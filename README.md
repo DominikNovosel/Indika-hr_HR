@@ -20,7 +20,7 @@ Glasovi nisu prevedeni.
    ```
    U toj se mapi već nalaze datoteke igre `pakchunk0-WindowsNoEditor.pak` i slične. Ne stavljaj prijevod u glavnu mapu igre.
 4. Pokreni igru i otvori **Postavke**.
-5. Za **jezik sučelja** i **jezik titlova** odaberi jezik koji se u popisu zove **Hrvatski** (na mjestu ruskog).
+5. Za **jezik sučelja** i **jezik titlova** odaberi jezik koji se u popisu zove **Hrvatski/Russian** (na mjestu ruskog).
 6. Jezik glasova odaberi po želji.
 
 ### Ako je instaliran češki ili neki drugi prijevod
